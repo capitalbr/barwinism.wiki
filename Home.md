@@ -1,7 +1,7 @@
 Welcome to the barwinism wiki!
 
 + [MVP list](mvp-list)
-+ [Schema](database schema)
++ [Schema](Database-Schema)
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
