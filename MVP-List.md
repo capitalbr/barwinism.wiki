@@ -35,4 +35,4 @@ BarWinism, is a crowed sourced lyric annotation site that allows users to partic
    * All contributions will link to their corresponding page.
    * Users will be able to edit their profile picture, email, etc.
    * Users will be able to delete their account.
-### 9. Production README (7/06/2019, 0.5 days)
+### 9. Production README (7/05/2019, 0.5 days)
