@@ -1,6 +1,6 @@
 Welcome to the barwinism wiki!
 
-[Barwinism Live](/wiki)
+[Barwinism Live](https://github.com/capitalbr/barwinism/wiki/Home/_edit)
 
 + [MVP list](mvp-list)
 + [Database Schema](Database-Schema)
