@@ -25,8 +25,14 @@ BarWinism, is a crowed sourced lyric annotation site that allows users to partic
    * Comments will be displayed below the song.
 ### 7. Search Songs (1 day)
    * Users can search for songs through text to find that songs show page.
+   * Option to search by different criteria (most popular, genre, time window, tags(bonus))
 ### Tags (1 day)
-   * Improve search results
+   * Improve search results by tagging songs with keywords
+   * Add tag creation functionality to song creation form.
 ### 8. Users profile page
-   * See your contributions, activity, and account info/profile picture.
+   * Users will be able to see their account info like email, profile picture.
+   * Users will have a running feed of their account activity (contributions, upvotes, comments, etc).
+   * All contributions will link to their corresponding page.
+   * Users will be able to edit their profile picture, email, etc.
+   * Users will be able to delete their account.
 ### 9. Production README (0.5 days)
