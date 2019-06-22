@@ -1,5 +1,7 @@
 Welcome to the barwinism wiki!
 
+[Barwinism Live](/wiki)
+
 + [MVP list](mvp-list)
 + [Database Schema](Database-Schema)
 + [Frontend Routes & Components](Frontend-Routes-and-Components)
