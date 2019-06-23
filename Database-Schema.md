@@ -20,7 +20,6 @@ Database Schema
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | not null, indexed, unique |
 | `body`            | string    | not null                  | 
-| `artist_collaborators_id`| integer   | not null, indexed  |
 | `album_id`        | integer   | not null, indexed         | 
 | `cover_art`       | string    | nut null                  |     
 | `created_at`      | datetime  | not null                  |
@@ -28,6 +27,7 @@ Database Schema
 + index on `title, unique: true`
 + index on `album_id`
 + index on `artist_collaborators_id`
++ foreign_key `album_id` references the `albums` table
 
 ## `genre (or tags)`
 | column name       | data type | details                   |
@@ -44,6 +44,9 @@ Database Schema
 + index on `artist_id`
 + index on `album_id`
 + presence true of only one of (artist_id, track_id, or album_id)
++ foreign_key `track_id` references the `tracks` table
++ foreign_key `artist_id` references the `artists` table
++ foreign_key `album_id` references the `albums` table
 
 
 ## `album`
@@ -67,6 +70,8 @@ Database Schema
 | `updated_at`      | datetime  | not null                  |
 + index on `album_id`
 + index on `artist_id`
++ foreign_key `album_id` references the `albums` table
++ foreign_key `artist_id` references the `artists` table
 
 ## `artist_collaborators (join table)`
 | column name       | data type | details                   |
@@ -78,8 +83,10 @@ Database Schema
 | `updated_at`      | datetime  | not null                  |
 + index on `track_id`
 + index on `artist_id`
++ foreign_key `track_id` references the `tracks` table
++ foreign_key `artist_id` references the `artists` table
 
-## `artist`
+## `artists`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -105,8 +112,10 @@ Database Schema
 + index on `track_id, unique: true`
 + index on `user_id, unique: true`
 + index on `highlighted text`
++ foreign_key `user_id` references the `users` table
++ foreign_key `track_id` references the `tracks` table
 
-## `about`
+## `abouts`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -116,6 +125,7 @@ Database Schema
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 + index on `track_id, unique: true`
++ foreign_key `track_id` references the `tracks` table
 
 ## `suggestions`
 | column name       | data type | details                   |
@@ -128,6 +138,8 @@ Database Schema
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 + presence true of only one of (annotation_id, about_id)
++ foreign_key `annotation_id` references the `annotations` table
++ foreign_key `about_id` references the `abouts` table
 
 ## `proposed_edits`
 | column name       | data type | details                   |
@@ -143,3 +155,6 @@ Database Schema
 + index on `annotation_id`
 + index on `about_id`
 + presence true of only one of (annotation_id, about_id)
++ foreign_key `user_id` references the `users` table
++ foreign_key `annotation_id` references the `annotations` table
++ foreign_key `about_id` references the `abouts` table
