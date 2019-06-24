@@ -73,7 +73,7 @@ Database Schema
 + foreign_key `album_id` references the `albums` table
 + foreign_key `artist_id` references the `artists` table
 
-## `artist_collaborators (join table)`
+## `track_collaborators (join table)`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
