@@ -9,7 +9,7 @@ Database Schema
 | `session_token`   | string    | not null, indexed, unique |
 | `avatar`          | string    |                           |
 | `cover_art`       | string    |                           |
-| `body`            | string    |                           |
+| `bio`             | string    |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 + index on `username, unique: true`
