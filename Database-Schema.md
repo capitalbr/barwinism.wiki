@@ -119,12 +119,15 @@ Database Schema
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
+| `user_id`         | integer   | not null, indexed, unique |
 | `track_id`        | integer   | not null, indexed, unique |
 | `body`            | string    | not null, unique          |
 | `upvotes`         | integer   |                           |    
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 + index on `track_id, unique: true`
++ index on `user_id, unique: true`
++ foreign_key `user_id` references the `users` table
 + foreign_key `track_id` references the `tracks` table
 
 ## `suggestions`
@@ -133,11 +136,14 @@ Database Schema
 | `id`              | integer   | not null, primary key     |
 | `annotation_id`   | integer   |                           |
 | `about_id`        | integer   |                           |
+| `user_id`         | integer   | not null, indexed, unique |
 | `body`            | string    | not null                  |
 | `upvotes`         | integer   |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 + presence true of only one of (annotation_id, about_id)
++ index on `user_id, unique: true`
++ foreign_key `user_id` references the `users` table
 + foreign_key `annotation_id` references the `annotations` table
 + foreign_key `about_id` references the `abouts` table
 
