@@ -10,7 +10,7 @@ The following routes, defined in App, will render components between NavBar and 
 
 * /
    * ChartsComponent (song index based on selectable filters or user input in search bar)
-      * SongComponent
+      * TrackComponent
 * /login
    * SessionForm
 * /signup
