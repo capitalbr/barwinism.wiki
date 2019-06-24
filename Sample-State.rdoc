@@ -4,14 +4,14 @@
     suggestions: {
       1: {
         id: 1,
-        suggestion_id: null,
-        about_id: null,
-        annotation_id: 23,
-        user_id: 24,
+        suggestionId: null,
+        aboutId: null,
+        annotationId: 23,
+        userId: 24,
         body: "should not just repeat the lyric need to explain it",
         upvotes: 12,
-        created_at: 12/14/19,
-        updated_at: 12/14/19
+        createdAt: 12/14/19,
+        updatedAt: 12/14/19
       }
     },
     users: {
@@ -19,13 +19,13 @@
         id: 11,
         username: "the_one",
         email: neo@neo.com,
-        password_digest: "124252346h4lk56hk4jh6lk23jh6l2k34h",
-        session_token: ";al2l3kkjb34l34j;l5j3l4j34l4;l3j4lj"
+        passwordDigest: "124252346h4lk56hk4jh6lk23jh6l2k34h",
+        sessionToken: ";al2l3kkjb34l34j;l5j3l4j34l4;l3j4lj"
         avatar: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
-        cover_art: null,
+        coverArt: null,
         bio: null
-        created_at: 12/14/19,
-        updated_at: 12/14/19               
+        createdAt: 12/14/19,
+        updatedAt: 12/14/19               
       }
     },
     tracks: {
@@ -33,22 +33,22 @@
         id: 1,
         title: "songy",
         body: "Very long body of song lyrics....",
-        album_id: 40,
-        cover_art: "https://...",
-        created_at: 12/14/19,
-        updated_at: 12/14/19 
+        albumId: 40,
+        coverArt: "https://...",
+        createdAt: 12/14/19,
+        updatedAt: 12/14/19 
        }
     },
     annotations {
       1: {
         id: 1, 
-        user_id: 268,
-        track_id: 25,
+        userId: 268,
+        trackId: 25,
         body: "this part signifies...",
-        highlighted_text: "few lines of song",
+        highlightedText: "few lines of song",
         upvotes: 26,
-        created_at: 12/14/19,
-        updated_at: 12/14/19
+        createdAt: 12/14/19,
+        updatedAt: 12/14/19
       }
     },
     
