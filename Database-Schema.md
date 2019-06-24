@@ -164,3 +164,33 @@ Database Schema
 + foreign_key `user_id` references the `users` table
 + foreign_key `annotation_id` references the `annotations` table
 + foreign_key `about_id` references the `abouts` table
+
+
+## `comments`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `user_id`         | integer   | not null, indexed         |
+| `track_id`        | integer   | not null, indexed         |
+| `body`            | string    | not null                  |
+| `upvotes`         | integer   |                           |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
++ index on `user_id`
++ index on `track_id`
++ foreign_key `user_id` references the `users` table
++ foreign_key `track_id` references the `trackss` table
+
+
+## `follows` (self join table)
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `follower_id`     | integer   | not null, indexed         |
+| `following_id`    | integer   | not null, indexed         |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
++ index on `follower_id`
++ index on `following_id`
++ foreign_key `follower_id` references the `users` and `artists` tables
++ foreign_key `following_id` references the `users` and `artists` tables
