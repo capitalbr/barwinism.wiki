@@ -1,6 +1,6 @@
 Welcome to the barwinism wiki!
 
-[Barwinism Live](https://github.com/capitalbr/barwinism/wiki)
+[Barwinism Live](https://barwinism.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Database Schema](Database-Schema)
@@ -8,3 +8,4 @@ Welcome to the barwinism wiki!
 + [Backend Routes](Backend-Routes)
 + [Sample State](sample-state)
 
+https://github.com/capitalbr/barwinism/wiki/_new
