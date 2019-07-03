@@ -8,4 +8,3 @@ Welcome to the barwinism wiki!
 + [Backend Routes](Backend-Routes)
 + [Sample State](sample-state)
 
-https://github.com/capitalbr/barwinism/wiki/_new
